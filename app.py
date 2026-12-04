@@ -3,8 +3,8 @@ import streamlit as st
 import pandas as pd
 
 # 2. Título y descripción que ve el usuario al abrir la aplicación
-st.title("📦 Seguimiento de pedidos importados")
-st.write("Calcula el saldo por cobrar y los días de demora de un pedido. Datos de ejemplo hipotéticos.")
+st.title("📦 AlToque · Seguimiento de pedidos importados")
+st.write("Tu pedido, al toque: calcula el saldo por cobrar y los días de demora. Datos de ejemplo hipotéticos.")
 
 # 3. Campos para que el usuario escriba o elija los datos del pedido
 cliente = st.selectbox("Cliente", ["Bodega Doña Rosa", "Importaciones Gamarra SAC", "Tienda Tech Miraflores"])
